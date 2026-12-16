@@ -31,3 +31,7 @@ SolarMonitor/
 └── Receiver/
     ├── Receiver.ino
     └── secrets.h
+
+## Setup
+
+Edit the secrets.h file with your home network and solar dongle credentials. Them, load the receiver into one ESP32 microcontroller, and the transmitter into the other. Place the transmitter near the solar dongle, and the receiver within your home in range of your home wifi router.   
